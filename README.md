@@ -4,6 +4,8 @@
 
 Generates random-star galaxies as interconnected **clusters of 8–16 star systems** joined at narrow border chokepoints, creating natural strategic regions, local loops, and inter-cluster highways across the map:
 
+<img width="1918" height="1008" alt="Clusters - Copy" src="https://github.com/user-attachments/assets/74ac5058-6560-4eda-882b-5e63c3da7bc4" />
+
 | Galaxy Feature | Vanilla Random-Star Behavior | With Cluster Galaxy Mod |
 |---|---|---|
 | **Topology** | Uniform/organic random jump web | **Web-like clusters of 8–16 systems** up to the game's *Maximum Number of Systems* |
